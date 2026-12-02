@@ -75,7 +75,7 @@ document.getElementById('contact-open').addEventListener('click', openModal);
 document.getElementById('contact-close').addEventListener('click', closeModal);
 
 if (sessionStorage.getItem('contactFormClosed') !== 'true') {
-  setTimeout(openModal, 60000); // через 1 хвилину
+  setTimeout(openModal, 60000);
 }
 
 // ===== 4. Перехід на нічний/денний режим =====
